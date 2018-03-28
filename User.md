@@ -6,5 +6,5 @@
 - wildSide: string,
 - createdAt: date,
 - email: string,
-- password: string,-
+- password: string,
 - scores: array of numbers
