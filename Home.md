@@ -1,1 +1,5 @@
-Welcome to the paris-0218-w1lDe3r-keurkeur wiki!
+# Data models
+
+- [Scoring](https://github.com/WildCodeSchool/paris-0218-w1lDe3r-keurkeur/wiki/Scoring)
+- [User](https://github.com/WildCodeSchool/paris-0218-w1lDe3r-keurkeur/wiki/User)
+- Game Interface (coming soon?)
