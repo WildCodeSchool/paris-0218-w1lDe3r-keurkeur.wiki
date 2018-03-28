@@ -1,6 +1,6 @@
-- id: number (?), 
-- userName: user.userName,
-- scoreDate: date (timestamp),
-- campus: user.campus,
-- profilePicture: user.profilePicture,
-- bestScore: higher score of user.score[]
+- id: `Number` (?), 
+- userName: `User.userName`,
+- scoreDate: `Date` (timestamp),
+- campus: `User.campus`,
+- profilePicture: `User.profilePicture`,
+- bestScore: higher score of `User.score`[]
