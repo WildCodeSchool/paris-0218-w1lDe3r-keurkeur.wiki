@@ -1,0 +1,11 @@
+userName: string,
+firstName: string,
+lastName: string,
+campus: string,
+birthdayDay: date,
+wildSide: string,
+createdAt: date,
+email: string,
+password: string,
+profilePicture: image,
+scores: []
