@@ -1,6 +1,7 @@
 - userName: string,
 - firstName: string,
 - lastName: string,
+- profilePicture: string,
 - campus: string,
 - birthdayDay: date,
 - wildSide: string,
